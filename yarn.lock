@@ -1838,9 +1838,9 @@ levn@^0.4.1:
     type-check "~0.4.0"
 
 liquidjs@^10.21.1:
-  version "10.31.1"
-  resolved "https://registry.yarnpkg.com/liquidjs/-/liquidjs-10.31.1.tgz#c81a4389d4add6965c1fb5413ae061e9551b0c5f"
-  integrity sha512-JALKucOUATIZIkG17NVL/bVwuzpuWP99JJpjUAwJuzJJJ32oOOV6+VXCDbamdkzWX432ajXnPo3aXl9fAS6Zwg==
+  version "10.31.2"
+  resolved "https://registry.yarnpkg.com/liquidjs/-/liquidjs-10.31.2.tgz#82f11409961bd4ed4f1de9cac57417ea6d52bd03"
+  integrity sha512-lF2lYLO7N3VwYmaPiKnrsK05KRuBjOt+LnUC/Old5E6vLFXyMzTq2sNUQjfGa15r82wq7DtmmZgxMhBBsGrZnw==
   dependencies:
     commander "^10.0.0"
 
